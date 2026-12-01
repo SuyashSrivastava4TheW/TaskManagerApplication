@@ -1,5 +1,7 @@
 # Task Manager REST API
 
+🚀 **Live Demo:** [https://task-manager-rest-api-ten.vercel.app/](https://task-manager-rest-api-ten.vercel.app/)
+
 A secure, stateless RESTful API for managing tasks, built with Spring Boot, Spring Security, and JWT authentication. Each user can only access and manage their own tasks, with centralized exception handling and request validation baked in.
 
 ## Features
@@ -56,7 +58,7 @@ Exceptions thrown at any layer are caught centrally by a `@RestControllerAdvice`
 | GET    | `/api/tasks/{id}`    | Get a single task by ID         | Yes            |
 | POST   | `/api/tasks`         | Create a new task               | Yes            |
 | PUT    | `/api/tasks/{id}`    | Update an existing task         | Yes            |
-| DELETE | `/api/tasks/{id}`    | Delete a task                   | Yes            |
+| DELETE | `/api/tasks/{id}`   | Delete a task                   | Yes            |
 
 > Update this table to match your actual endpoints, request/response bodies, and any query parameters you support (e.g. filtering by status, pagination).
 
